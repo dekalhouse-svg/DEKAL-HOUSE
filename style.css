@@ -22,3 +22,19 @@ body{background:#fff;color:#0f172a}
 .nav-cta{background:#2563eb;color:#fff;border-color:#2563eb}
 .whatsapp-float svg{width:27px;height:27px;display:block}
 .service-symbol svg{width:23px;height:23px;fill:none;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;stroke-linejoin:round}
+
+/* Ajustements d'identité et des actions principales */
+.brand{display:inline-flex;align-items:center;gap:11px;white-space:nowrap}
+.brand span{font-size:17px;font-weight:800;letter-spacing:.035em;color:var(--ink)}
+.btn-primary{background:var(--brand);color:#fff;border-color:var(--brand)}
+.btn-primary:hover{background:var(--brand-dark);border-color:var(--brand-dark)}
+.btn-outline{min-height:47px;display:inline-flex;align-items:center;justify-content:center;padding:0 18px;border:1.5px solid var(--brand);border-radius:8px;background:#fff;color:var(--brand-dark);font-size:13px;font-weight:700}
+.btn-outline:hover{background:#eff6ff}
+@media(max-width:700px){
+  .brand{gap:8px}
+  .brand img{width:43px;height:43px}
+  .brand span{font-size:15px;letter-spacing:.02em}
+  .actions{align-items:stretch}
+  .actions .btn{width:100%}
+  .actions .btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+}
