@@ -39,26 +39,7 @@ body{background:#fff;color:#0f172a}
   .actions .btn-outline{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
 }
 
-/* Présentation dédiée à GE-STOCK — styles isolés de la carte */
-.project-ge-stock{display:flex;flex-direction:column}
-.project-ge-stock .ge-stock-visual{min-height:210px;padding:23px;background:#111;color:#fff;display:flex;flex-direction:column;justify-content:space-between;gap:20px;overflow:hidden;position:relative}
-.project-ge-stock .ge-stock-visual:after{content:"";position:absolute;width:190px;height:190px;border:1px solid #ffffff18;border-radius:50%;right:-75px;top:-85px;pointer-events:none}
-.project-ge-stock .ge-stock-brand{display:flex;align-items:center;gap:14px;position:relative;z-index:1}
-.project-ge-stock .ge-stock-brand img{width:58px;height:58px;object-fit:contain;border-radius:13px;flex:0 0 auto}
-.project-ge-stock .ge-stock-brand div{display:grid;gap:2px}
-.project-ge-stock .ge-stock-kicker{font-size:9px;letter-spacing:.16em;font-weight:700;color:#aaa}
-.project-ge-stock .ge-stock-brand strong{font-size:22px;line-height:1.15;letter-spacing:.045em;color:#fff}
-.project-ge-stock .ge-stock-brand small{font-size:11px;color:#b8b8b8}
-.project-ge-stock .ge-stock-preview{position:relative;z-index:1;border:1px solid #ffffff20;border-radius:12px;padding:12px 13px;background:#ffffff0a}
-.project-ge-stock .ge-stock-preview-label{display:block;color:#aaa;font-size:8px;font-weight:800;letter-spacing:.15em;margin-bottom:9px}
-.project-ge-stock .ge-stock-preview-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
-.project-ge-stock .ge-stock-preview-grid span{display:grid;gap:3px;padding:9px;border-radius:8px;background:#ffffff0d;min-width:0}
-.project-ge-stock .ge-stock-preview-grid small{font-size:8px;color:#aaa;letter-spacing:.08em}
-.project-ge-stock .ge-stock-preview-grid b{font-size:12px;color:#fff}
-.project-ge-stock .project-body{flex:1}
-.project-ge-stock .ge-stock-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
-.project-ge-stock .private-label{display:inline-flex;align-items:center;justify-content:center;padding:5px 9px;border:1px solid #d8d8d8;border-radius:5px;color:#555;background:#f7f7f7;font-size:9px;font-weight:800;letter-spacing:.1em}
-.project-ge-stock h3{letter-spacing:-.025em}
-.project-ge-stock .ge-stock-features{display:flex;flex-wrap:wrap;gap:7px;margin-top:15px}
-.project-ge-stock .ge-stock-features span{padding:6px 9px;border:1px solid #e5e7eb;border-radius:6px;background:#fafafa;color:#555;font-size:10px;font-weight:650}
-@media(max-width:700px){.project-ge-stock .ge-stock-visual{min-height:205px;padding:20px}.project-ge-stock .ge-stock-brand img{width:54px;height:54px}}
+
+/* Badge de confidentialité GE-STOCK, aligné sur les métadonnées des autres cartes */
+.project-meta{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.private-label{display:inline-flex;align-items:center;padding:4px 8px;border:1px solid var(--line);border-radius:5px;color:var(--muted);background:#f8fafc;font-size:9px;font-weight:800;letter-spacing:.1em;white-space:nowrap}
