@@ -57,3 +57,35 @@ body{background:#fff;color:#0f172a}
   line-height:1.4;
   white-space:nowrap;
 }
+
+
+/* Corrections ciblées : logo entier et photo d'équipe mieux cadrée */
+.brand img{
+  width:58px;
+  height:58px;
+  aspect-ratio:1 / 1;
+  object-fit:contain;
+  flex:0 0 58px;
+}
+.team-photo-main img{
+  object-position:center 12%;
+}
+@media(max-width:700px){
+  .brand img{
+    width:52px;
+    height:52px;
+    flex-basis:52px;
+  }
+  .team-photo-main{
+    grid-row:auto;
+    grid-column:span 2;
+    height:auto;
+    aspect-ratio:4 / 3;
+  }
+  .team-photo-main img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    object-position:center 12%;
+  }
+}
