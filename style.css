@@ -122,3 +122,14 @@ body{background:#fff;color:#0f172a}
   .team-photo{aspect-ratio:1 / 1;height:auto}
   .team-photo-main{aspect-ratio:4 / 3;height:auto}
 }
+
+
+/* Accueil desktop : éviter le grand vide au-dessus du contenu */
+@media(min-width:701px){
+  .hero{
+    min-height:auto;
+    justify-content:flex-start;
+    padding-top:64px;
+    padding-bottom:25px;
+  }
+}
